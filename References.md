@@ -13,6 +13,16 @@ https://ru.wikipedia.org/wiki/Бауэр,_Фридрих_Людвиг
 https://ru.wikipedia.org/wiki/Технологическая_сингулярность
 https://shelek.com/view/translate/212
 
+## Книги о программной энтропии и эволюции ПО
+
+- Andrew Hunt, David Thomas — [The Pragmatic Programmer](https://www.oreilly.com/library/view/the-pragmatic-programmer/9780135956977/f_0020.xhtml). Тема 3 посвящена программной энтропии.
+- Tom Mens, Serge Demeyer — [Software Evolution](https://link.springer.com/book/10.1007/978-3-540-76440-3). Исследования эволюции программных систем.
+- Neil Ernst, Rick Kazman, Julien Delange — [Technical Debt in Practice](https://mitpress.mit.edu/9780262542111/technical-debt-in-practice/). Технический долг на протяжении жизненного цикла ПО.
+- Adam Tornhill — [Software Design X-Rays](https://www.oreilly.com/library/view/software-design-x-rays/9781680505795/). Анализ истории изменений кода и технического долга.
+- Frederick P. Brooks Jr. — [The Mythical Man-Month](https://www.pearson.com/en-gb/subject-catalog/p/mythical-man-month-the-essays-on-software-engineering-anniversary-edition/P200000000149/9780132119160). Сложность и концептуальная целостность программных систем.
+- Meir M. Lehman, László A. Belady — [Program Evolution: Processes of Software Change](https://books.google.com/books/about/Program_Evolution.html?id=P6YK0AEACAAJ). Исследования процессов изменения программ.
+- [Законы Лемана об эволюции ПО](https://en.wikipedia.org/wiki/Lehman%27s_laws_of_software_evolution), в частности закон возрастающей сложности.
+
 Цитаты
 
 ## Дэйкстра "Смиренный Программист" (EWD340)
